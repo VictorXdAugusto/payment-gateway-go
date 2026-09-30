@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+!.env.example
+docs
+work
+.claude
+CLAUDE.md
+*.md
+bin
